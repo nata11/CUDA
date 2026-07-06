@@ -1,0 +1,27 @@
+# Build output
+build/
+cmake-build-*/
+bin/
+obj/
+out/
+dist/
+
+# Compiled objects / binaries
+*.o
+*.obj
+*.out
+*.so
+*.a
+*.exe
+
+# CMake cache/artifacts (in case a project builds in-place)
+CMakeCache.txt
+CMakeFiles/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
